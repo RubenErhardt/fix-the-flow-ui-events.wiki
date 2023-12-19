@@ -1,3 +1,5 @@
+## HTML## 
+
 ```HTML
 <!DOCTYPE html>
 <html lang="en">
@@ -34,7 +36,7 @@
   </body>
 </html>
 ```
-
+## CSS
 ```CSS
 /* Basic style */
 :root {
@@ -134,7 +136,7 @@ a:nth-of-type(12) {
   transition: transform 0.3s ease; 
 }
 ```
-
+## JAVASCRIPT
 ```JAVASCRIPT
 let interaction = document.querySelector('a:nth-of-type(12)')
 
